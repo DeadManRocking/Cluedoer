@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "ClueDoer\u00ae",
+  "short_name": "ClueDoer",
+  "description": "Classic Tudor mansion detective dossier and constraint-propagation solver for Clue\u00ae.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "prefer_related_applications": false,
+  "background_color": "#133a2c",
+  "theme_color": "#23120c",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
